@@ -55,7 +55,7 @@
   "peerDependencies": {
     "@arckit/i18n": ">=1",
     "i18next": ">=25",
-    "piqure": ">=2",
+    "piqure": ">=2.3.1",
     "react": ">=19"
   },
   "devDependencies": {
@@ -74,7 +74,7 @@
     "i18next": "^25.0.0",
     "knip": "^6.53.0",
     "lint-staged": "^17.7.0",
-    "piqure": "^2.2.0",
+    "piqure": "^2.3.1",
     "publint": "^0.3.25",
     "react": "^19.0.0",
     "semantic-release": "^26.0.1",
