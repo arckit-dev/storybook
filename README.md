@@ -6,7 +6,7 @@ Storybook decorators and utilities for i18n-enabled component stories.
 [![npm downloads](https://img.shields.io/npm/dm/@arckit/storybook)](https://www.npmjs.com/package/@arckit/storybook)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/@arckit/storybook)](https://bundlephobia.com/package/@arckit/storybook)
 [![codecov](https://codecov.io/gh/arckit-dev/storybook/graph/badge.svg)](https://codecov.io/gh/arckit-dev/storybook)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 
 ## 📑 Table of Contents
 
